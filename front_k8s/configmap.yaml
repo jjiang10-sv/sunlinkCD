@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: sunlink-dashboard-config
+  namespace: sunlink
+  labels:
+    app: sunlink-dashboard
+data:
+  # Server configuration
+  PORT: "8080"
+  
+  # OAuth service URL (update with your actual service)
+  OAUTH_MESH_URL: "http://oauth-repo:8080"
+  
+  # GHL API base URL
+  GHL_API_BASE_URL: "https://services.leadconnectorhq.com"

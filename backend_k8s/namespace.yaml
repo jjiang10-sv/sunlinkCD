@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: sunlink
+  labels:
+    app: ghl-oauth
+    environment: production
